@@ -1,0 +1,9 @@
+{
+  "name": "@mystoq/react",
+  "version": "0.1.0",
+  "description": "React components for Mystoq storefronts",
+  "main": "src/index.jsx",
+  "license": "MIT",
+  "peerDependencies": { "react": ">=18" },
+  "homepage": "https://mystoq.com"
+}
